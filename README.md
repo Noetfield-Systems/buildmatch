@@ -16,3 +16,6 @@ This repository contains multiple construction-workflow experiments and producti
 The old `gh-pages` branch is a **legacy static BuildMatch** site. The FieldChange product has live API endpoints, SQLite, paid order/approval workflows, and webhook verification. Those cannot run inside static GitHub Pages; they run on Railway. GitHub remains the version-controlled source and deployment trigger.
 
 Changing files on `main` or `gh-pages` does **not** update the production application. Never point the `buildworkflow.ca` customer domain at the legacy static site if the goal is the live FieldChange product.
+
+## Ecosystem Atlas navigation
+Consult the private [Noetfield ECOSYSTEM-ATLAS](https://github.com/Noetfield-Systems/ECOSYSTEM-ATLAS) for cross-system topology, planet boundaries, data authorities and integration routes. It is a navigation projection only; this repository's source-local SSOT, implementation, tenant/customer data and legal/IP boundaries remain authoritative. See docs/atlas/ECOSYSTEM-ATLAS-ROUTE.md.

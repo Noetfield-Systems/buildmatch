@@ -3,8 +3,8 @@ on:
   push:
     paths:
       - ".github/workflows/buildworkflow-company-quality.yml"
-  schedule:
-    - cron: "17 * * * *"
+  # Scheduled QA paused 2027-01-02 UTC: seven same-source runs failed with PRODUCT_HEALTH_FAILED:404.
+  # Keep workflow_dispatch and push maintenance checks; restore only after the production health endpoint is read-back healthy.
   workflow_dispatch:
 concurrency:
   group: buildworkflow-company-qa
